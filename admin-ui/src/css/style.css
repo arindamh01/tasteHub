@@ -1,0 +1,5 @@
+/* Project-specific overrides on top of Bootstrap (imported in src/js/vendor.js) */
+
+.nav-link.active {
+  font-weight: 600;
+}
