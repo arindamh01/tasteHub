@@ -1,4 +1,4 @@
-# TasteHub- jakir
+# TasteHub- jakir 
 
 A food delivery platform built as a training project: a customer-facing website, an admin panel, and a Node.js backend API.
 
